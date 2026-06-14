@@ -1,0 +1,52 @@
+{
+  "project_type": "dashboard",
+  "modules": [
+    "properties",
+    "rentals",
+    "bookings",
+    "users",
+    "reports"
+  ],
+  "pages": [
+    "home",
+    "properties_list",
+    "property_details",
+    "rentals_list",
+    "rental_details",
+    "bookings_list",
+    "booking_details",
+    "login",
+    "register",
+    "profile",
+    "admin_dashboard"
+  ],
+  "permissions": {
+    "guest": [
+      "home",
+      "properties_list",
+      "property_details",
+      "rentals_list",
+      "rental_details",
+      "login",
+      "register"
+    ],
+    "user": [
+      "home",
+      "properties_list",
+      "property_details",
+      "rentals_list",
+      "rental_details",
+      "bookings_list",
+      "booking_details",
+      "profile"
+    ],
+    "admin": [
+      "admin_dashboard",
+      "properties_manage",
+      "rentals_manage",
+      "bookings_manage",
+      "users_manage",
+      "reports"
+    ]
+  }
+}
